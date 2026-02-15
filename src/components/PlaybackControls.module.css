@@ -1,0 +1,39 @@
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn {
+  background: #2a2a3e;
+  border: 1px solid #555;
+  border-radius: 6px;
+  color: #ddd;
+  font-size: 0.9rem;
+  padding: 6px 16px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.btn:hover {
+  background: #3a3a5e;
+  border-color: #646cff;
+}
+
+.btnActive {
+  background: #646cff;
+  border-color: #646cff;
+  color: #fff;
+}
+
+.speedLabel {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.frameCounter {
+  font-family: 'Fira Code', 'Cascadia Code', monospace;
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-left: auto;
+}
